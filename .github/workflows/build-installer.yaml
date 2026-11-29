@@ -10,9 +10,9 @@ on:
     tags: ["v*"]
 
 env:
-  TALOS_VERSION: v1.13.13
-  ZFS_EXT: ghcr.io/siderolabs/zfs:2.4.3-v1.13.13   # modules for 6.18.65-talos (v1.13.13 kernel)
-  ZPOOL_EXT: ghcr.io/containdk/talos-zpool-extension:0.8.1-v1.13
+  TALOS_VERSION: v1.14.7
+  ZFS_EXT: ghcr.io/siderolabs/zfs:2.4.4-v1.14.7   # modules for 6.18.65-talos (v1.14.7 kernel)
+  ZPOOL_EXT: ghcr.io/containdk/talos-zpool-extension:0.11.1-v1.14
   AMD_UCODE_EXT: ghcr.io/siderolabs/amd-ucode:20261124
   NUT_EXT: ghcr.io/siderolabs/nut-client:2.8.5
 
